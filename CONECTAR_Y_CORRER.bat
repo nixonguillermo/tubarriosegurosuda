@@ -1,0 +1,3 @@
+@echo off
+echo Abriendo Ionic...
+call "%~dp0iniciar.bat"

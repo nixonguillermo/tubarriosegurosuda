@@ -1,0 +1,15 @@
+INSTRUCCIONES PARA ESTUDIANTES (PASO A PASO)
+
+PASO 1: Conecta el USB a la computadora.
+
+PASO 2: Abre la carpeta del USB.
+
+PASO 3: Haz DOBLE CLIC en el archivo:
+        CREAR_PAGINA.bat
+
+PASO 4: Escribe el nombre de la pagina (ej: compras) y presiona ENTER.
+
+IMPORTANTE:
+- NO abras cmd ni escribas comandos manualmente.
+- SIEMPRE usa CREAR_PAGINA.bat.
+- Si aparece [ERROR], pide ayuda al profesor.
