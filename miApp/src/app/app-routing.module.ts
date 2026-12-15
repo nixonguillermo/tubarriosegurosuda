@@ -10,7 +10,11 @@ const routes: Routes = [
     path: '',
     redirectTo: 'home',
     pathMatch: 'full'
+  },  {
+    path: 'urgilez',
+    loadChildren: () => import('./urgilez/urgilez.module').then( m => m.UrgilezPageModule)
   },
+
 ];
 
 @NgModule({
