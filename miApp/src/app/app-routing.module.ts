@@ -10,7 +10,11 @@ const routes: Routes = [
     path: '',
     redirectTo: 'home',
     pathMatch: 'full'
+  },  {
+    path: 'caiza',
+    loadChildren: () => import('./caiza/caiza.module').then( m => m.CaizaPageModule)
   },
+
 ];
 
 @NgModule({
