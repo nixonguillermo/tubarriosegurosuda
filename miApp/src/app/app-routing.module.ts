@@ -10,7 +10,11 @@ const routes: Routes = [
     path: '',
     redirectTo: 'home',
     pathMatch: 'full'
+  },  {
+    path: 'mendoza',
+    loadChildren: () => import('./mendoza/mendoza.module').then( m => m.MendozaPageModule)
   },
+
 ];
 
 @NgModule({
