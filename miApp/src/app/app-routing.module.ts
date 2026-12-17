@@ -19,6 +19,10 @@ const routes: Routes = [
     loadChildren: () => import('./urgilez/urgilez.module').then( m => m.UrgilezPageModule)
 >>>>>>> c5b1a126849b6f81b6a652dfeb7984568e4c7a8a
   },
+  {
+    path: 'caiza',
+    loadChildren: () => import('./caiza/caiza.module').then( m => m.CaizaPageModule)
+  },
 
 ];
 
