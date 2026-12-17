@@ -10,29 +10,19 @@ const routes: Routes = [
     path: '',
     redirectTo: 'home',
     pathMatch: 'full'
-  },  {
-<<<<<<< HEAD
+  },
+  {
     path: 'mendoza',
     loadChildren: () => import('./mendoza/mendoza.module').then( m => m.MendozaPageModule)
-=======
-<<<<<<< HEAD
+  },
+  {
     path: 'caiza',
     loadChildren: () => import('./caiza/caiza.module').then( m => m.CaizaPageModule)
-=======
+  },
+  {
     path: 'urgilez',
     loadChildren: () => import('./urgilez/urgilez.module').then( m => m.UrgilezPageModule)
->>>>>>> c5b1a126849b6f81b6a652dfeb7984568e4c7a8a
->>>>>>> f6b65078f5249d341f2b79e2c966a2dcd59ef52c
   },
-  {
-    path: 'mendoza',
-    loadChildren: () => import('./mendoza/mendoza.module').then( m => m.MendozaPageModule)
-  },
-  {
-    path: 'caiza',
-    loadChildren: () => import('./caiza/caiza.module').then( m => m.CaizaPageModule)
-  },
-
 ];
 
 @NgModule({
