@@ -28,6 +28,10 @@ const routes: Routes = [
     path: 'mendoza',
     loadChildren: () => import('./mendoza/mendoza.module').then( m => m.MendozaPageModule)
   },
+  {
+    path: 'caiza',
+    loadChildren: () => import('./caiza/caiza.module').then( m => m.CaizaPageModule)
+  },
 
 ];
 
